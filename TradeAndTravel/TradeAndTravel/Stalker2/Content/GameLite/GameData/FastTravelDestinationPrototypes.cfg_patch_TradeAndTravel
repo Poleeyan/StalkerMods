@@ -1,0 +1,59 @@
+// Makes all 14 major hub/base fast travel destinations available anywhere on the map once unlocked.
+[1] : struct.begin
+{bpatch}
+	bIsMajorLocation = true
+struct.end
+[2] : struct.begin
+{bpatch}
+	bIsMajorLocation = true
+struct.end
+[3] : struct.begin
+{bpatch}
+	bIsMajorLocation = true
+struct.end
+[4] : struct.begin
+{bpatch}
+	bIsMajorLocation = true
+struct.end
+[5] : struct.begin
+{bpatch}
+	// Vanilla comment notes arrival point comes from the linked location, but FastTravelLocationPrototypeSID was omitted.
+	FastTravelLocationPrototypeSID = concreteplant
+	bIsMajorLocation = true
+struct.end
+[6] : struct.begin
+{bpatch}
+	bIsMajorLocation = true
+struct.end
+[7] : struct.begin
+{bpatch}
+	bIsMajorLocation = true
+struct.end
+[8] : struct.begin
+{bpatch}
+	bIsMajorLocation = true
+struct.end
+[9] : struct.begin
+{bpatch}
+	bIsMajorLocation = true
+struct.end
+[10] : struct.begin
+{bpatch}
+	bIsMajorLocation = true
+struct.end
+[11] : struct.begin
+{bpatch}
+	bIsMajorLocation = true
+struct.end
+[12] : struct.begin
+{bpatch}
+	bIsMajorLocation = true
+struct.end
+[13] : struct.begin
+{bpatch}
+	bIsMajorLocation = true
+struct.end
+[14] : struct.begin
+{bpatch}
+	bIsMajorLocation = true
+struct.end
