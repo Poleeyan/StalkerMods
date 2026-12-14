@@ -1,9 +1,0 @@
-// Increases A-Life guide minor location fast travel radius from 400m to 1km.
-[0] : struct.begin
-{bpatch}
-	MinorLocationRadius = 100000.0
-struct.end
-[1] : struct.begin
-{bpatch}
-	MinorLocationRadius = 100000.0
-struct.end
