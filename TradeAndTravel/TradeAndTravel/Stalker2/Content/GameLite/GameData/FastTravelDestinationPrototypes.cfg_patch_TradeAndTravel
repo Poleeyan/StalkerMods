@@ -17,8 +17,6 @@ struct.end
 struct.end
 [5] : struct.begin
 {bpatch}
-	// Vanilla comment notes arrival point comes from the linked location, but FastTravelLocationPrototypeSID was omitted.
-	FastTravelLocationPrototypeSID = concreteplant
 	bIsMajorLocation = true
 struct.end
 [6] : struct.begin
